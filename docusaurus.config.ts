@@ -109,6 +109,25 @@ const config: Config = {
         docs: {
           sidebarPath: './sidebars.ts',
           routeBasePath: '/',
+          // Docs with `sidebar_custom_props: {hidden: true}` stay reachable by URL but are left
+          // out of the sidebar. A category left with no items turns into a plain link to its index page.
+          async sidebarItemsGenerator({defaultSidebarItemsGenerator, ...args}) {
+            const items = await defaultSidebarItemsGenerator(args);
+            const hidden = new Set(
+              args.docs.filter((doc) => doc.frontMatter.sidebar_custom_props?.hidden).map((doc) => doc.id),
+            );
+            const prune = (list: typeof items): typeof items =>
+              list.flatMap((item) => {
+                if (item.type === 'doc' && hidden.has(item.id)) return [];
+                if (item.type !== 'category') return [item];
+                const children = prune(item.items);
+                if (children.length === 0 && item.link?.type === 'doc') {
+                  return [{type: 'doc' as const, id: item.link.id, label: item.label}];
+                }
+                return [{...item, items: children}];
+              });
+            return prune(items);
+          },
         },
         blog: false,
         theme: {

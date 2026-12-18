@@ -2,7 +2,7 @@
 title: "Sharing a preview of your Shopify theme"
 sidebar_label: "Sharing a theme preview"
 description: "Create a preview link so others can see your unpublished Wise theme without access to your Shopify admin."
-sidebar_position: 6
+sidebar_position: 7
 ---
 
 ## Sharing a preview of your Shopify theme

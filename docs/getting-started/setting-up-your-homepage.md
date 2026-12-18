@@ -11,7 +11,7 @@ Your home page is the first thing many customers see. Wise comes with a fully bu
 
 ## What the home page ships with
 
-When you open the **Home page** template in the theme editor, you see these sections, in this order:
+When you open the **Home page** template in the theme editor, you see these sections, in this order. To see where each one appears on the page, use the interactive [Home page map](/getting-started/home-page-map).
 
 1. [Image banner](/sections/banners/image-banner): a large hero image with a heading and buttons.
 2. **Scrolling icon with text**, a [Scrolling text banner](/sections/banners/scrolling-text-banner): a moving strip of short messages with icons.
@@ -61,6 +61,7 @@ Some sections in the sidebar carry a custom name, for example **Button** or **Im
 
 ## Related articles
 
+* [Home page map](/getting-started/home-page-map)
 * [Navigating the theme editor](/getting-started/navigating-the-theme-editor)
 * [Setting up navigation](/getting-started/setting-up-navigation)
 * [Sections](/sections)
