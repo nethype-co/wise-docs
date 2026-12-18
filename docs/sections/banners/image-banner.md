@@ -2,6 +2,7 @@
 title: "Image banner"
 sidebar_label: "Image banner"
 description: "Show a large image or video with a heading, text and buttons on top, and optional floating product cards."
+sidebar_position: 3
 ---
 
 import SectionMeta from '@site/src/components/SectionMeta';

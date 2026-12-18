@@ -2,6 +2,7 @@
 title: "Orbit carousel"
 sidebar_label: "Orbit carousel"
 description: "Show portrait images on a curved arc that rotates, with the text of the centered slide below it."
+sidebar_position: 1
 ---
 
 import SectionMeta from '@site/src/components/SectionMeta';
@@ -17,6 +18,12 @@ The **Orbit carousel** section places portrait images on a curved arc. The cente
 </div>
 
 You will find the section under **Banners** in the **Add section** menu. It starts with a heading and five slides.
+
+## How to set up an orbit carousel
+
+New to this section? The step-by-step guide shows you how to prepare the images, fill the slides, shape the arc and set up autoplay and colors. It also rebuilds the Orbit carousels from the Wise and Monsoon home pages.
+
+[How to set up an orbit carousel →](/sections/banners/orbit-carousel/how-to-set-up-an-orbit-carousel)
 
 ## Section structure
 

@@ -2,7 +2,7 @@
 title: "Customizing your theme by editing theme files"
 sidebar_label: "Editing theme files"
 description: "Edit the Wise theme code safely, learn where styles live and when to use Custom Liquid or custom CSS instead."
-sidebar_position: 7
+sidebar_position: 8
 ---
 
 ## Customizing your theme by editing theme files

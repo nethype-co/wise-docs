@@ -2,6 +2,7 @@
 title: "Editorial"
 sidebar_label: "Editorial"
 description: "Combine a banner at the top with columns, grids, products or text stacked below it in one section."
+sidebar_position: 1
 ---
 
 import SectionMeta from '@site/src/components/SectionMeta';
@@ -21,6 +22,12 @@ You will find the section under **Banners** in the **Add section** menu. It star
 :::tip
 The [Editorial banner](/sections/banners/editorial-banner) section uses the same content blocks, but places all of them on top of one background image instead of below a banner.
 :::
+
+## How to set up an editorial section
+
+New to this section? The step-by-step guide shows you how to set up the banner, blend it into the content below with a gradient, and add products, tiles or text. It also rebuilds both Editorial sections from the Wise home page.
+
+[How to set up an editorial section →](/sections/banners/editorial-section/how-to-set-up-an-editorial-section)
 
 ## Section structure
 

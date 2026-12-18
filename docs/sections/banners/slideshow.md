@@ -2,6 +2,7 @@
 title: "Slideshow"
 sidebar_label: "Slideshow"
 description: "Show several full-width images in a looping slideshow, each with its own text, buttons and product cards."
+sidebar_position: 6
 ---
 
 import SectionMeta from '@site/src/components/SectionMeta';

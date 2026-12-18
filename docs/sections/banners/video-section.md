@@ -2,6 +2,7 @@
 title: "Image with video"
 sidebar_label: "Image with video"
 description: "Show an image and a video side by side, with your text placed on one of them."
+sidebar_position: 7
 ---
 
 import SectionMeta from '@site/src/components/SectionMeta';

@@ -8,6 +8,7 @@
 - [Installing and choosing a preset](https://support.wise-theme.com/getting-started/installing-and-choosing-a-preset): Add the Wise theme to your Shopify store and pick the preset that fits your brand: Wise or Monsoon.
 - [Navigating the theme editor](https://support.wise-theme.com/getting-started/navigating-the-theme-editor): Find your way around the Shopify theme editor with Wise: section groups, templates, nested blocks and theme settings.
 - [Setting up your homepage](https://support.wise-theme.com/getting-started/setting-up-your-homepage): See which sections the Wise home page ships with and how to replace the demo content with your own.
+- [Home page map](https://support.wise-theme.com/getting-started/home-page-map): Interactive screenshots of the Wise and Monsoon home pages: point at any part of the page to see which section it is and open its article.
 - [Setting up navigation](https://support.wise-theme.com/getting-started/setting-up-navigation): Create menus in Shopify and connect them to the Wise header, mega menus, mobile menu and footer.
 - [Sharing a theme preview](https://support.wise-theme.com/getting-started/sharing-a-preview-of-your-shopify-theme): Create a preview link so others can see your unpublished Wise theme without access to your Shopify admin.
 - [Editing theme files](https://support.wise-theme.com/getting-started/customizing-your-theme-by-editing-theme-files): Edit the Wise theme code safely, learn where styles live and when to use Custom Liquid or custom CSS instead.
@@ -64,10 +65,12 @@
 ## Sections: Banners
 
 - [Editorial](https://support.wise-theme.com/sections/banners/editorial-section): Combine a banner at the top with columns, grids, products or text stacked below it in one section.
+- [How to set up an editorial section](https://support.wise-theme.com/sections/banners/editorial-section/how-to-set-up-an-editorial-section): Build an Editorial section step by step: a banner on top, a gradient that blends it into the content, and products, grids or text stacked below.
 - [Editorial banner](https://support.wise-theme.com/sections/banners/editorial-banner): Stack text, columns, grids or products on top of a full background image or video.
 - [Image banner](https://support.wise-theme.com/sections/banners/image-banner): Show a large image or video with a heading, text and buttons on top, and optional floating product cards.
 - [Image with video](https://support.wise-theme.com/sections/banners/video-section): Show an image and a video side by side, with your text placed on one of them.
 - [Orbit carousel](https://support.wise-theme.com/sections/banners/orbit-carousel): Show portrait images on a curved arc that rotates, with the text of the centered slide below it.
+- [How to set up an orbit carousel](https://support.wise-theme.com/sections/banners/orbit-carousel/how-to-set-up-an-orbit-carousel): Build an Orbit carousel step by step: prepare portrait images, fill the slides, shape the arc and set up autoplay, colors and mobile.
 - [Scrolling text banner](https://support.wise-theme.com/sections/banners/scrolling-text-banner): Show a line of text and icons that scrolls continuously across the screen, with an optional background image.
 - [Slideshow](https://support.wise-theme.com/sections/banners/slideshow): Show several full-width images in a looping slideshow, each with its own text, buttons and product cards.
 

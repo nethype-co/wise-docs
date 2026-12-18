@@ -1,0 +1,142 @@
+.pageMap {
+  margin: 1.5rem 0 2rem;
+}
+
+.scroller {
+  max-height: 80vh;
+  overflow-y: auto;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 8px;
+  background: var(--wise-surface);
+  scroll-behavior: smooth;
+}
+
+.canvas {
+  position: relative;
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.pageMap .canvas a.area {
+  position: absolute;
+  left: 0;
+  right: 0;
+  display: block;
+  outline: 2px solid transparent;
+  outline-offset: -2px;
+  transition: background-color 0.15s ease, outline-color 0.15s ease;
+  container-type: size;
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Thin sections (announcement bar, scrolling text): center a smaller marker. */
+@container (max-height: 48px) {
+  .marker {
+    top: 50%;
+    transform: translateY(-50%) scale(0.8);
+    transform-origin: left center;
+  }
+}
+
+.pageMap .canvas a.area:hover,
+.pageMap .canvas a.area:focus-visible,
+.pageMap .canvas a.areaActive {
+  z-index: 2;
+  background: rgba(155, 255, 146, 0.18);
+  color: inherit;
+  outline-color: var(--wise-link-underline);
+  text-decoration: none;
+}
+
+.marker {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px;
+  border-radius: 999px;
+  background: #2a2a2a;
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: var(--wise-accent);
+  color: #2a2a2a;
+}
+
+.label {
+  display: none;
+  padding-right: 8px;
+  white-space: nowrap;
+}
+
+.area:hover .label,
+.area:focus-visible .label,
+.areaActive .label {
+  display: inline;
+}
+
+.legend {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+  columns: 2;
+  column-gap: 2rem;
+}
+
+.legend li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 6px;
+  break-inside: avoid;
+}
+
+.locate {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 26px;
+  height: 26px;
+  padding: 0 4px;
+  line-height: 1;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--wise-ink);
+  font: inherit;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.locate:hover,
+.legendActive .locate {
+  border-color: var(--wise-link-underline);
+  background: var(--wise-accent);
+  color: #2a2a2a;
+}
+
+@media (max-width: 600px) {
+  .legend {
+    columns: 1;
+  }
+}

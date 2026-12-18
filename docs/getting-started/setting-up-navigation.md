@@ -2,7 +2,7 @@
 title: "Setting up your navigation"
 sidebar_label: "Setting up navigation"
 description: "Create menus in Shopify and connect them to the Wise header, mega menus, mobile menu and footer."
-sidebar_position: 5
+sidebar_position: 6
 ---
 
 ## Setting up your navigation

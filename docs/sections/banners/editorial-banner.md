@@ -2,6 +2,7 @@
 title: "Editorial banner"
 sidebar_label: "Editorial banner"
 description: "Stack text, columns, grids or products on top of a full background image or video."
+sidebar_position: 1
 ---
 
 import SectionMeta from '@site/src/components/SectionMeta';

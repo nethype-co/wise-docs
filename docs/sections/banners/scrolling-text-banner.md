@@ -2,6 +2,7 @@
 title: "Scrolling text banner"
 sidebar_label: "Scrolling text banner"
 description: "Show a line of text and icons that scrolls continuously across the screen, with an optional background image."
+sidebar_position: 5
 ---
 
 import SectionMeta from '@site/src/components/SectionMeta';
